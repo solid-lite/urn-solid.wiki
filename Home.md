@@ -8,7 +8,7 @@ This page outlines the trade-offs of different strategies for defining RDF predi
 
 | **Strategy**                 | **Example**                                   | **Description**                                                                            |
 |-----------------------------|-----------------------------------------------|--------------------------------------------------------------------------------------------|
-| **URN:Solid**               | `urn:solid:foo`                               | A URN-based local identifier for rapid prototyping.                                        |
+| **URN:solid**               | `urn:solid:foo`                               | A URN-based local identifier for rapid prototyping.                                        |
 | **Pod-local URI**           | `/profile/card#foo`                           | A user- or app-local identifier, unique to the Pod domain.                                 |
 | **Custom HTTP URI**         | `https://app.example/vocab#foo`               | A hosted vocabulary term by the app or organization.                                       |
 | **W3ID**                    | `https://w3id.org/solid/foo`                  | Long-term stable URI under community control.                                              |
@@ -18,7 +18,7 @@ This page outlines the trade-offs of different strategies for defining RDF predi
 
 ## 📊 2. Trade-offs Matrix
 
-| **Criteria**                            | **URN:Solid** | **Pod-local URI** | **Custom HTTP URI** | **W3ID** | **Global Standard** |
+| **Criteria**                            | **URN:solid** | **Pod-local URI** | **Custom HTTP URI** | **W3ID** | **Global Standard** |
 |----------------------------------------|:-------------:|:-----------------:|:-------------------:|:-------:|:-------------------:|
 | Simple for developers                  | ✅            | ✅                 | ✅                   | ⚠️      | ⚠️                   |
 | Requires minting process               | ❌            | ❌                 | ⚠️                   | ✅      | ✅                   |
