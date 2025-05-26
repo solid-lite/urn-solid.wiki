@@ -20,7 +20,7 @@ This page outlines the trade-offs of different strategies for defining RDF predi
 
 | **Criteria**                            | **URN:solid** | **Pod-local URI** | **Custom HTTP URI** | **W3ID** | **Global Standard** |
 |----------------------------------------|:-------------:|:-----------------:|:-------------------:|:-------:|:-------------------:|
-| Simple for developers                  | ✅            | ✅                 | ✅                   | ⚠️      | ⚠️                   |
+| Simple for developers                  | ✅            | ✅                 | ✅                   | ⚠️*     | ⚠️                   |
 | Requires minting process               | ❌            | ❌                 | ⚠️                   | ✅      | ✅                   |
 | Globally unique                        | ❌            | ⚠️                 | ✅                   | ✅      | ✅                   |
 | Dereferenceable                        | ❌            | ✅                 | ✅                   | ✅      | ✅                   |
@@ -29,12 +29,16 @@ This page outlines the trade-offs of different strategies for defining RDF predi
 | Privacy-preserving                     | ✅            | ✅                 | ⚠️                   | ❌      | ❌                   |
 | Best for interop across apps           | ❌            | ⚠️                 | ✅                   | ✅      | ✅                   |
 | Works offline / air-gapped setups      | ✅            | ✅                 | ⚠️                   | ❌      | ❌                   |
-| Encourages rapid prototyping           | ✅            | ✅                 | ⚠️                   | ❌      | ❌                   |
+| Encourages rapid prototyping           | ✅            | ✅                 | ⚠️                   | ❌*     | ❌                   |
 | Stable long-term                       | ❌            | ❌                 | ⚠️                   | ✅      | ✅                   |
 
 ✅ = Yes / good  
 ⚠️ = Possible, but trade-offs  
 ❌ = No / not recommended for that use case
+
+* feedback from Noel de Martin
+
+> I can prototype an app using a w3id vocabulary without registering it for real until the app is "done". I also disagree with all the ❌ on that column
 
 ---
 
